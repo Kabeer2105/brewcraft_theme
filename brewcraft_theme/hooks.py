@@ -29,8 +29,8 @@ app_license = "mit"
 # app_include_js = "/assets/brewcraft_theme/js/brewcraft_theme.js"
 
 # include js, css files in header of web template
-# web_include_css = "/assets/brewcraft_theme/css/brewcraft_theme.css"
-# web_include_js = "/assets/brewcraft_theme/js/brewcraft_theme.js"
+web_include_css = "/assets/brewcraft_theme/css/brewcraft.css"
+web_include_js = "/assets/brewcraft_theme/js/brewcraft.js"
 
 # include custom scss in every website theme (without file extension ".scss")
 # website_theme_scss = "brewcraft_theme/public/scss/website"
